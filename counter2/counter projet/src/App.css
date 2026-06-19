@@ -1,0 +1,11 @@
+ #root {
+  text-align: center; 
+}
+h1 {
+  font-size: 60px;
+}
+
+button {
+  font-size: 30px;
+  padding: 10px 20px;
+}
